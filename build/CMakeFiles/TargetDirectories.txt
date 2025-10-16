@@ -1,0 +1,5 @@
+/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/CMakeFiles/PasswordManager.dir
+/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/CMakeFiles/edit_cache.dir
+/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/CMakeFiles/rebuild_cache.dir
+/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/CMakeFiles/PasswordManager_autogen_timestamp_deps.dir
+/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/CMakeFiles/PasswordManager_autogen.dir

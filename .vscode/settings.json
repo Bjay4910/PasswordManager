@@ -1,0 +1,17 @@
+{
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+  "C_Cpp.default.includePath": [
+    "/Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers",
+    "/Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers",
+    "/Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers",
+    "/Users/kingjames/Qt/6.9.2/macos/mkspecs/**",
+    "${workspaceFolder}/**"
+  ],
+  "files.associations": {
+    "qvariant": "cpp",
+    "qstring": "cpp",
+    "qguiapplication": "cpp",
+    "qregularexpression": "cpp"
+  }
+}

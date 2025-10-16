@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/PasswordManager_autogen/mocs_compilation.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/mocs_compilation.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/PasswordManager_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/main.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/main.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/main.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/mainwindow.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/mainwindow.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/mainwindow.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/mainwindow.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/credential.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/credential.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/credential.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/credential.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/databasemanager.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/databasemanager.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/databasemanager.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/databasemanager.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/userauthenticator.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/userauthenticator.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/userauthenticator.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/userauthenticator.cpp.o"
+},
+{
+  "directory": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/build/PasswordManager_autogen/include\" -I\"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager\" -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtCore.framework/Headers -iframework /Users/kingjames/Qt/6.9.2/macos/lib -isystem /Users/kingjames/Qt/6.9.2/macos/mkspecs/macx-clang -isystem /Users/kingjames/Qt/6.9.2/macos/include -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtGui.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtWidgets.framework/Headers -isystem /Users/kingjames/Qt/6.9.2/macos/lib/QtSql.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/PasswordManager.dir/utilities.cpp.o -c \"/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/utilities.cpp\"",
+  "file": "/Users/kingjames/Documents/From MacBookAir/JRSEM1/CS245 C++/PasswordManager/utilities.cpp",
+  "output": "CMakeFiles/PasswordManager.dir/utilities.cpp.o"
+}
+]
